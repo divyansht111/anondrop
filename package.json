@@ -1,0 +1,24 @@
+﻿{
+  "name": "anondrop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anonymous Q&A messaging platform - NGL clone",
+  "packageManager": "pnpm@11.8.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm run --parallel --filter \"./apps/*\" dev",
+    "dev:server": "pnpm run --filter @anondrop/server dev",
+    "dev:client": "pnpm run --filter @anondrop/client dev",
+    "build": "pnpm run --filter \"./apps/*\" build",
+    "start": "pnpm run --filter @anondrop/server start",
+    "lint": "pnpm run --parallel --filter \"./apps/*\" lint",
+    "test": "pnpm run --parallel --filter \"./apps/*\" test",
+    "clean": "rimraf node_modules apps/*/node_modules packages/*/node_modules"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.5"
+  }
+}
